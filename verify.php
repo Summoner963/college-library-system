@@ -6,6 +6,7 @@ use PHPMailer\PHPMailer\Exception;
 require 'PHPMailer/src/Exception.php';
 require 'PHPMailer/src/PHPMailer.php';
 require 'PHPMailer/src/SMTP.php';
+$mail_config = require __DIR__ . '/mail_config.php'; // private, not on GitHub: see mail_config.example.php
 
 if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['signup'])) {
     $name = trim($_POST['Name']);
@@ -93,12 +94,12 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['signup'])) {
             $mail->isSMTP();
             $mail->Host = 'smtp.gmail.com';
             $mail->SMTPAuth = true;
-            $mail->Username = 'countryaustralia0@gmail.com';
-            $mail->Password = 'otpe rvyy ujmd fgbz';
+            $mail->Username = $mail_config['username'];
+            $mail->Password = $mail_config['password'];
             $mail->SMTPSecure = PHPMailer::ENCRYPTION_STARTTLS;
             $mail->Port = 587;
 
-            $mail->setFrom('countryaustralia0@gmail.com', 'Library Management System');
+            $mail->setFrom($mail_config['username'], 'Library Management System');
             $mail->addAddress($email, $name);
 
             $mail->isHTML(true);

@@ -4,6 +4,7 @@ require('dbconn.php');
 require 'PHPMailer/src/Exception.php';
 require 'PHPMailer/src/PHPMailer.php';
 require 'PHPMailer/src/SMTP.php';
+$mail_config = require __DIR__ . '/mail_config.php'; // private, not on GitHub: see mail_config.example.php
 
 use PHPMailer\PHPMailer\PHPMailer;
 use PHPMailer\PHPMailer\Exception;
@@ -31,12 +32,12 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
                 $mail->isSMTP();
                 $mail->Host = 'smtp.gmail.com';
                 $mail->SMTPAuth = true;
-                $mail->Username = 'countryaustralia0@gmail.com';
-                $mail->Password = 'otpe rvyy ujmd fgbz';
+                $mail->Username = $mail_config['username'];
+                $mail->Password = $mail_config['password'];
                 $mail->SMTPSecure = PHPMailer::ENCRYPTION_STARTTLS;
                 $mail->Port = 587;
     
-                $mail->setFrom('countryaustralia0@gmail.com', 'Library Management System');
+                $mail->setFrom($mail_config['username'], 'Library Management System');
                 $mail->addAddress($email);
 
                 $mail->isHTML(true);
