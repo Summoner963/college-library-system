@@ -1,3 +1,6 @@
+-- SAMPLE DATA: made-up people. Every account opens with Demo@1234.
+-- Change the admin passwords before putting this online.
+--
 -- phpMyAdmin SQL Dump
 -- version 5.2.1
 -- https://www.phpmyadmin.net/
@@ -260,10 +263,6 @@ CREATE TABLE `temp_user` (
 -- Dumping data for table `temp_user`
 --
 
-INSERT INTO `temp_user` (`ID`, `Name`, `Type`, `Category`, `RollNo`, `EmailId`, `MobNo`, `Password`, `VerificationCode`, `VerificationExpiry`) VALUES
-(30, 'Suman Dangal', 'Student', 'bca', 'bca', 'sumandagalpro@gmail.com', '9803340062', '$2y$10$qcRysEjXhRD0LF/houf29.JRqT.cmjk9JwL/4pHXk73fEcW2vuwMe', '948268', '2024-05-28 10:25:18'),
-(32, 'Suman Dangal', 'Student', 'bca', 'b07825', 'sumandangalpro@gmail.com', '9803340062', '$2y$10$Vlxl0y5RyUCeo72nBkZB7e9d9TOrBAJWC8J3.9Xgiz5b6yb.UJ1Me', '576517', '2024-05-28 11:05:24'),
-(44, 'ranjita ghimire', 'Student', 'bca', 'b08001', 'abc@gmail.com', '9866126783', '$2y$10$wagpFOBoqxz4dqUpw4vDMOeGxf3ZHFzdJG47/SsaVsMKKBQmD2fvW', '925269', '2024-05-29 11:25:06');
 
 -- --------------------------------------------------------
 
@@ -286,17 +285,17 @@ CREATE TABLE `user` (
 --
 
 INSERT INTO `user` (`RollNo`, `Name`, `Type`, `Category`, `EmailId`, `MobNo`, `Password`) VALUES
-('admin1', 'admin first', 'Admin', '', 'adminfirst@gmail.com', '9803350052', 'admin@123'),
-('admin2', 'admin second', 'Admin', '', 'adminsecond@gmail.com', '9803350051', '$2y$10$GH46jMJ1oJUTemNplsOHfu4XqX/YZypXi.yEb36YLjaWVb6BH6jvi'),
-('admin3', 'admin third', 'Admin', '', 'adminthird@gmail.com', '9803350053', '$2y$10$PPS1GIpl5cWb2RUT6/zF3ONnt8ILUu6ASHYQSwVzmzMyLOES5CS.u'),
-('b07701', 'second user', 'Student', 'bca', 'seconduser@gmail.com', '9803340062', 'user@123'),
-('b07804', 'user one', 'Student', 'bca', 'sijan.dhami@gmail.com', '9803340062', '$2y$10$tddwJVGw7P0s/LNjd302ue2rzQpMgla.1Lxxy4MQuUwGFIF4g7MH2'),
-('b07817', 'Ranjita Ghimire', 'Student', 'bca', 'sumandangalbro@gmail.com', '9803340062', '$2y$10$PhS7roJo1Y83gE86EXpw7OQsaQUyvb.0Y7c33/8gzFanV8ilpHGc2'),
-('b07825', 'Suman Dangal', 'Student', 'bca', 'countryanother0@gmail.com', '9803340062', '$2y$10$n7S8yfG.4OaGlBlBFg.cs.q8WHhpyp3rO7i.mUOd79F9mEql1q3fG'),
-('b07901', 'ajaya tamang', 'Student', 'bca', 'ajaya@gmail.com', '9800045587', '$2y$10$GpMu9hF5NW/whKce.o445OwXo7Lrg9TYtVyQu5yx/vrcr24De7nk2'),
-('b07906', 'anup shrestha', 'Student', 'bca', 'anupshrestha@gmail.com', '9800045587', ' password_hash(user@123, PASSWORD_DEFAULT)'),
-('b08035', 'user four', 'Student', 'bca', 'srijan.dhami@gmail.com', '9803340062', '$2y$10$pvRhio1DOJPEWtqOqYHdpucPI6GNKwI1hBR8Mms58jikBfa4w0ipi'),
-('c08001', 'prashant sir', 'Student', 'csit', 'prashant.kct@gmail.com', '9803340062', '$2y$10$117Pi/lGe3twtkUIejigLOSEVpffybBfab1o8ymfDKZNtlxrke75O');
+('admin1', 'Demo Admin 1', 'Admin', '', 'admin1@example.com', '9800000001', '$2y$10$CnPHmld1jN5I.Rpd3yroGO4ZHtm4ufmMzBsyBziNTbBBu28i9L4Ou'),
+('admin2', 'Demo Admin 2', 'Admin', '', 'admin2@example.com', '9800000002', '$2y$10$CnPHmld1jN5I.Rpd3yroGO4ZHtm4ufmMzBsyBziNTbBBu28i9L4Ou'),
+('admin3', 'Demo Admin 3', 'Admin', '', 'admin3@example.com', '9800000003', '$2y$10$CnPHmld1jN5I.Rpd3yroGO4ZHtm4ufmMzBsyBziNTbBBu28i9L4Ou'),
+('b07701', 'Demo Student 4', 'Student', 'bca', 'b07701@example.com', '9800000004', '$2y$10$CnPHmld1jN5I.Rpd3yroGO4ZHtm4ufmMzBsyBziNTbBBu28i9L4Ou'),
+('b07804', 'Demo Student 5', 'Student', 'bca', 'b07804@example.com', '9800000005', '$2y$10$CnPHmld1jN5I.Rpd3yroGO4ZHtm4ufmMzBsyBziNTbBBu28i9L4Ou'),
+('b07817', 'Demo Student 6', 'Student', 'bca', 'b07817@example.com', '9800000006', '$2y$10$CnPHmld1jN5I.Rpd3yroGO4ZHtm4ufmMzBsyBziNTbBBu28i9L4Ou'),
+('b07825', 'Demo Student 7', 'Student', 'bca', 'b07825@example.com', '9800000007', '$2y$10$CnPHmld1jN5I.Rpd3yroGO4ZHtm4ufmMzBsyBziNTbBBu28i9L4Ou'),
+('b07901', 'Demo Student 8', 'Student', 'bca', 'b07901@example.com', '9800000008', '$2y$10$CnPHmld1jN5I.Rpd3yroGO4ZHtm4ufmMzBsyBziNTbBBu28i9L4Ou'),
+('b07906', 'Demo Student 9', 'Student', 'bca', 'b07906@example.com', '9800000009', '$2y$10$CnPHmld1jN5I.Rpd3yroGO4ZHtm4ufmMzBsyBziNTbBBu28i9L4Ou'),
+('b08035', 'Demo Student 10', 'Student', 'bca', 'b08035@example.com', '9800000010', '$2y$10$CnPHmld1jN5I.Rpd3yroGO4ZHtm4ufmMzBsyBziNTbBBu28i9L4Ou'),
+('c08001', 'Demo Student 11', 'Student', 'csit', 'c08001@example.com', '9800000011', '$2y$10$CnPHmld1jN5I.Rpd3yroGO4ZHtm4ufmMzBsyBziNTbBBu28i9L4Ou');
 
 --
 -- Indexes for dumped tables
